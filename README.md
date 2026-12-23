@@ -7,3 +7,5 @@ Se publican en `cartas.byepass.cl`:
 - `<set>/<número>/high.webp` (600 px) y `low.webp` (245 px).
 
 Cuando TCGdex publica una carta con foto, el sitio usa la de TCGdex.
+
+Para subir fotos: `python files/cartas-extra.py <carpeta> --subir` (ver el comentario al inicio del script).
